@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "product": "Pure Tokens",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "channel": "stable",
-  "notes": "One-click configuration now changes only explicitly Switch-owned fields while preserving personal client settings, nested options and custom labels. This fixes false conflicts caused by additional settings in Claude Desktop and other clients.",
-  "pub_date": "2026-11-14T04:42:10.639Z",
-  "min_supported_version": "1.0.0",
+  "notes": "This update improves retries for share posters and free resources, music task recovery, model status guidance and media results, along with connection selection and Claude Desktop Skills compatibility.",
+  "pub_date": "2026-11-21T04:25:23.776Z",
+  "min_supported_version": "1.1.0",
   "mandatory": false,
   "distribution": {
     "mode": "community",
@@ -13,44 +13,44 @@
     "updater_trust": "tauri-detached-signature"
   },
   "notes_urls": {
-    "en-US": "https://raw.githubusercontent.com/puretokensx/puretokens-desktop-releases/main/notes/1.0.0.en-US.md",
-    "zh-CN": "https://raw.githubusercontent.com/puretokensx/puretokens-desktop-releases/main/notes/1.0.0.zh-CN.md"
+    "en-US": "https://raw.githubusercontent.com/puretokensx/puretokens-desktop-releases/main/notes/1.1.0.en-US.md",
+    "zh-CN": "https://raw.githubusercontent.com/puretokensx/puretokens-desktop-releases/main/notes/1.1.0.zh-CN.md"
   },
   "downloads": {
     "windows": {
-      "url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/v1.0.0/Pure.Tokens_1.0.0_x64-setup.exe",
-      "sha256": "e774b9f4033bf5c1507b7c5549863d8828a63a3311b7e2b4448667dffce57140",
-      "size": 44761897
+      "url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/v1.1.0/Pure.Tokens_1.1.0_x64-setup.exe",
+      "sha256": "2d9caaa2dd0098c5f69797ae4dc18ee02ffb3d0af7ffafbf4fcdff451254babf",
+      "size": 44835572
     },
     "macosApple": {
-      "url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/v1.0.0/Pure.Tokens_1.0.0_aarch64.dmg",
-      "sha256": "44404b06bce941f4d9583c31080e2b1546382c60ba21c4f90c680d27319fed69",
-      "size": 49325644
+      "url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/v1.1.0/Pure.Tokens_1.1.0_aarch64.dmg",
+      "sha256": "e43215aa979f440cffc5ab25fd9fcaf65068f8c3f30ef21a2c1c10d3b6b6e5c8",
+      "size": 49453792
     },
     "macosIntel": {
-      "url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/v1.0.0/Pure.Tokens_1.0.0_x64.dmg",
-      "sha256": "53d7147272f857c51161a6f1678a9e9f48054bd156aef21ec9d6ee5d70ba9b34",
-      "size": 51840803
+      "url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/v1.1.0/Pure.Tokens_1.1.0_x64.dmg",
+      "sha256": "fbc89f832e5c55185fd438ddd76537e7ce7f64b135b0e32968156d0e7beb0a35",
+      "size": 51980276
     }
   },
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/v1.0.0/Pure.Tokens_1.0.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTk82MkhLV0VxdGtyQkxRSVR2ZjM0RDcydjlWVTBaZC83bGlLSThJb1RyQTBPTElBTDgxZUNWWXpvS3dOM1M4YS92MFZRM0RDeEhPeitJeFJWeVkrall4c0dQbStlZEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NjI2Nzg1CWZpbGU6UHVyZSBUb2tlbnNfMS4wLjBfeDY0LXNldHVwLmV4ZQpVbDNnSzZ6Yjk4QTFYQmNkUWpZcS9OSXVyNSt0SExtajdmNU9GZm0rUlhRVzBpUUdCSVpVbE9ScGhvMnZMZHhjblhRS29IbUZKRG1iMVpUZlRhUUNDZz09Cg==",
-      "sha256": "e774b9f4033bf5c1507b7c5549863d8828a63a3311b7e2b4448667dffce57140",
-      "size": 44761897
+      "url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/v1.1.0/Pure.Tokens_1.1.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTk82MkhLV0VxdGtoNjByTENrMW9WRFJHUk1Ud2crUWtQUS8vcGlxK3BEVm5rYnMvV1BNSnJQMGI4aGYvUUFmY0lzTGJ1VVV1eGtMbEJRZHdhVGZLdlNSRXYxWnk2ZXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MjI3MTk5CWZpbGU6UHVyZSBUb2tlbnNfMS4xLjBfeDY0LXNldHVwLmV4ZQo1RWpGUm8yWC84WkdZVm12d3ZZSkVaU1VIZnpSMlh6QzhwVi9kc29LTnRYQXZuM1RRREl1Z1JpMmVnbXRyMHdFZGVFRnhQVWd1RnAxUmdqLzhUV2tBQT09Cg==",
+      "sha256": "2d9caaa2dd0098c5f69797ae4dc18ee02ffb3d0af7ffafbf4fcdff451254babf",
+      "size": 44835572
     },
     "darwin-aarch64": {
-      "url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/v1.0.0/Pure.Tokens_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTk82MkhLV0VxdGdZb2xPRmVFQzdEU2piZFVBUW5qbklOQThiYUVXaVZ0RjAvVDBqT29UaXoxN2o5NVNGRkY4aTBKOUVLUGtkUWxkMmxzMG5oNndWenV4a1hVWjN2dFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NjI5ODU2CWZpbGU6UHVyZSBUb2tlbnMuYXBwLnRhci5negptUzBaRXNtU1ZyZTVWeHRERU1hR0E5TmlsUFgrcFVtYjZmRmpZMlY3NVAwclJkeE14TTNibXVNOTVDQkdpOXB2Y0RmaHB5OGJVQThlT21pMmtUeUJCQT09Cg==",
-      "sha256": "ee140f866d5e3813574f71d934befa0f6b0029b991bd79808127ec14c07c3490",
-      "size": 49554777
+      "url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/v1.1.0/Pure.Tokens_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTk82MkhLV0VxdGpPaUNtaEZwaUtWa2xFOWdHbnl6dS92eS9qQkdhY0c0S0RuaXVtTnF2R0FYT1FsMVFTeFlMbmhyN0JLMFJmMHFWYmV0U1FDM254RlBNQnVucmRQbHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MjI5OTg0CWZpbGU6UHVyZSBUb2tlbnMuYXBwLnRhci5negpsdjFnWEM0WXFYdjh4LzhOZEFuenAyMERpOXY5aDBGMXBPQTB0MzhZZU1pVTIyNU9wOGMrTjE5NmU1UWJ3MkpYcnViRW5rdnErbnFoZ2hqTEt0MkJCQT09Cg==",
+      "sha256": "6181ca37aff0692720c378ab321d3cc3e1a8f3350ed3c4813c8376de7b99cb70",
+      "size": 49675350
     },
     "darwin-x86_64": {
-      "url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/v1.0.0/Pure.Tokens_x64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTk82MkhLV0VxdHJYVHhSNC9McGkzbE05ZWF4QjFqL3pqMThPR1J1YytqTUlJcmROV2ZlYU04NUM3TEt2U3E1c0c3TkNMWlBSQWk0MnR2ZEhqWTBaRE9BOGdaMHpRNXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NjMwODg4CWZpbGU6UHVyZSBUb2tlbnMuYXBwLnRhci5negpwV0hxV0FzTlRISHZCNTRoanNCaTN6cjJFcE5uUnllWHB6THU1NVMxUEtQU2xTbzdSRjV4WG5JYVVmaFhWT1o0RnFBQy9mZ3JXVzBpL0RVLzdSYkVCdz09Cg==",
-      "sha256": "12dadbc23c276df077a134199e38410992669db287eb0e152d596d04dbdafe96",
-      "size": 51785791
+      "url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/v1.1.0/Pure.Tokens_x64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTk82MkhLV0VxdHFkemxSSUZkeHNjUWhTNW9VMGF6SjBwNHIzL3ZyK3V0andzU2J4MlpsK203WUt3THZnZnVUdWlHUHp6ZURnSVRJejh3ZVFXNmVsYzVpam5kMFF2ZmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MjMzNjQ2CWZpbGU6UHVyZSBUb2tlbnMuYXBwLnRhci5negozdHB0SEtsOXlETHloVGpuMWl1dTB5YlhpSUdrV1hjeWtmMk1FSUErenArMExXUkowc1ZWc0RDQm00ZElFTzNCUTFucmdUalpPV0JYbWhTdEJlMUFBdz09Cg==",
+      "sha256": "e9657f99f03e16cffe5507f0557483a21542e9da17b450dff5fa5f2d4b6d3664",
+      "size": 51901245
     }
   }
 }
