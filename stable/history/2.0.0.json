@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "product": "Pure Tokens",
+  "version": "2.0.0",
+  "channel": "stable",
+  "notes": "Pure Tokens Switch 2.0.0 separates **Pure Tokens Studio** into a standalone companion desktop app, introduces the new tricolor glass-plate brand identity across desktop and in-app surfaces, and delivers the right-click tray usage popover, CNY default pricing in Model Plaza, `.swpkg` open project packages, and the multi-mode AI Video Studio with dual-layer ASS MV captions.",
+  "pub_date": "2026-12-13T04:32:21.503Z",
+  "min_supported_version": "2.0.0",
+  "mandatory": false,
+  "distribution": {
+    "mode": "community",
+    "platform_trust": "unsigned-unnotarized",
+    "updater_trust": "tauri-detached-signature"
+  },
+  "notes_urls": {
+    "en-US": "https://raw.githubusercontent.com/puretokensx/puretokens-desktop-releases/main/notes/2.0.0.en-US.md",
+    "zh-CN": "https://raw.githubusercontent.com/puretokensx/puretokens-desktop-releases/main/notes/2.0.0.zh-CN.md"
+  },
+  "downloads": {
+    "macosApple": {
+      "url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/v2.0.0/Pure.Tokens_2.0.0_aarch64.dmg",
+      "sha256": "efcb1ecfca753d717ebb1bb49e568e9cdfc8adef0c9a4e16781b1c81e3ca26ae",
+      "size": 18521630
+    },
+    "windows": {
+      "url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/v2.0.0/Pure.Tokens_2.0.0_x64-setup.exe",
+      "sha256": "9484155136cd9dd7d37aa010cb8b0437585dbd94e9fb8b95ee50ab5e98bb706d",
+      "size": 14891859
+    },
+    "macosIntel": {
+      "url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/v2.0.0/Pure.Tokens_2.0.0_x64.dmg",
+      "sha256": "e50f0d23b896481a46db19d2cbad0d7356694a97f9f35a96d14eb961e2048c7e",
+      "size": 19629671
+    }
+  },
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/v2.0.0/Pure.Tokens_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTk82MkhLV0VxdGdPbndLWjNvSTVkV0JleUlteWNMYkw5RVVHRnhLZVZyRHE3bTUzSGd0U3J2MzBkeHo5ZEQrb2NONjlPMDdaZ1hqczRuVWpOTWJmTXNRUUwwWkpiWUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM1NzE1CWZpbGU6UHVyZSBUb2tlbnMuYXBwLnRhci5negpQeWowZTc5cUIzbUFOM3ZwWmwwYWFvc1NxS0trQVhDS0MveDNIQ2tqU2cwcVQxeTJyMUZuTzA5dllMY2E4cXVZb1ZaaEZvSnFNT0hGeituSWtuYWNEQT09Cg==",
+      "sha256": "ee5dd8ecc23d6c34cb8d0d995e77246507837f985f6dbb89b6abf58938a0e401",
+      "size": 17863809
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/v2.0.0/Pure.Tokens_2.0.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTk82MkhLV0VxdGxkUHZNYmIraWhDZTNYazBtd0xVUU1mN1JPcnN5SlJaNkNkY0FkKzRmL1NDUlZwbDhqU0Z1YVA1bE96ZnRIdStvV0h5QzNKZzNWd1NqcmsxSFNBdndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM2MzE5CWZpbGU6UHVyZSBUb2tlbnNfMi4wLjBfeDY0LXNldHVwLmV4ZQoyTGRlRTR4RitWVHdKUzBCeG9TSUlnUUlZN3dSRTEzYUNsQkM3K1oyTDIzSjhnZXRPaE1uR051M3pwQWg0Qk9RZHdvYWROQ3AxWmdJTnhTQTc1WUZCdz09Cg==",
+      "sha256": "9484155136cd9dd7d37aa010cb8b0437585dbd94e9fb8b95ee50ab5e98bb706d",
+      "size": 14891859
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/v2.0.0/Pure.Tokens_x64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTk82MkhLV0VxdGxsaVF2SGNWby9ublNlUHM0czQ5RnViWm1JaUVNRXpKVHhqMDhlN1VFTDV0YXdrY2RDT1ZlQ1FkOHl1UWo1eDE1b0thUUlaTHNOeEQ1SGEyVHpieUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM2MjQ0CWZpbGU6UHVyZSBUb2tlbnMuYXBwLnRhci5negpNOWNPendyUTMzbWpKM0dxNTdlanhVVC94eWRsL3oxU3J0WnRNdFE1UkxUTVEwblVjQUZVMjNodTF5Z00rUWZHbXpHc1NCN0ZBZ3hWUUxYeERvMWJEZz09Cg==",
+      "sha256": "3eecae19cc87e3204e70aad09ff5641658ab60298cf3b1c8b659744bd9b5033a",
+      "size": 18850263
+    }
+  }
+}

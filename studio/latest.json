@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "pub_date": "2026-12-13T05:05:21.604Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "installer_url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/studio-v2.0.0/Pure-Tokens-Studio-2.0.0-darwin-aarch64.dmg",
+      "url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/studio-v2.0.0/Pure-Tokens-Studio-2.0.0-darwin-aarch64.app.tar.gz",
+      "sha256": "286acea313212a2c3b0e0d92e510d4623ff5e9d53b179a2e6df97c8283188e8f",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTk82MkhLV0VxdGduZGUxcXo0QmdjMXdReTY3VmJucTVnTmYwUWlkSGhGd2ljcXNpZmxHKzJ5cUVlZkJVTUxsVTFGSW4zZDJLVjZvZU93cWZTL1cxRkg2Qkl2bVphd0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM3MzMxCWZpbGU6UHVyZSBUb2tlbnMgU3R1ZGlvLmFwcC50YXIuZ3oKckJCcEVCZTBnTjUyVHNkT2hmK0FyRVJyT01keXNCaFdFYUpuSThlT0JINmlZamlnS3B0WllGSVg2VzdzbytVRUtkVU5hV2JJdTdqR2NQTzJWU2Z2QWc9PQo="
+    },
+    "darwin-x86_64": {
+      "installer_url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/studio-v2.0.0/Pure-Tokens-Studio-2.0.0-darwin-x86_64.dmg",
+      "url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/studio-v2.0.0/Pure-Tokens-Studio-2.0.0-darwin-x86_64.app.tar.gz",
+      "sha256": "777bc059f59820456f2eb9ce8bfc3aa1e247ddfdb063e1d54442297ce14c186e",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTk82MkhLV0VxdHVaZVJ0eWxjb2dGOCtaa1U4VFRmcndBUU9nclBnRkE4SWZnd2RtVmZzc0hmNmYyYyttS3NPcm9oelJYMmREbzhWZFZWaW5qQWVDaWRvMmRiMnNva0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM4Mjg0CWZpbGU6UHVyZSBUb2tlbnMgU3R1ZGlvLmFwcC50YXIuZ3oKc0cxNDRBZno3Qk9pMVhiT2NDQzhXZ3VqRzl3Qmd5UE9pSER5aXFtK3pBUitpbTlnM3JMTW9FbExEY01vdUY1TXZiRlNUeUxPSEdTdGd4KzZ4YjA1RHc9PQo="
+    },
+    "windows-x86_64": {
+      "installer_url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/studio-v2.0.0/Pure-Tokens-Studio-2.0.0-windows-x86_64.exe",
+      "url": "https://github.com/puretokensx/puretokens-desktop-releases/releases/download/studio-v2.0.0/Pure-Tokens-Studio-2.0.0-windows-x86_64.exe",
+      "sha256": "dff2ac28469416f051f8cda0a459b651207f7c5321a944910217527d9d47eb87",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTk82MkhLV0VxdGtVOHZNYU4zb2MreC92ZjNTcS9WZjVybmNpOVNtcDh2bEM4eVpEMDJuR2tiM1dyYmg0TEFMVUdRV1RaTEhZZWlZREpUTDJQR0xoa2ZOMmIrUWlBNHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTMzOTI1CWZpbGU6UHVyZS1Ub2tlbnMtU3R1ZGlvLTIuMC4wLXdpbmRvd3MteDg2XzY0LmV4ZQptOUpmUDRXTFQ0aDgvY1owWDAwMS9qeWhhdlNNOWtwcFY5eXRHMkowRzNVV09LSGV3U2cwSTNEWXRLeXJXNENjNjJpRVZteHA3cXlaNnlBejZCcGhDdz09Cg=="
+    }
+  }
+}
